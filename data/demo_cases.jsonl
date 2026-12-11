@@ -1,0 +1,10 @@
+{"id": "q1", "prompt": "What is 12 + 30?", "expected": "42", "kind": "exact"}
+{"id": "q2", "prompt": "What is 100 - 58?", "expected": "42", "kind": "exact"}
+{"id": "q3", "prompt": "What is 6 * 7?", "expected": "42", "kind": "exact"}
+{"id": "q4", "prompt": "What is 84 / 2?", "expected": "42", "kind": "exact"}
+{"id": "q5", "prompt": "What is 15 * 15?", "expected": "225", "kind": "exact"}
+{"id": "q6", "prompt": "What is 1000 / 8?", "expected": "125", "kind": "exact"}
+{"id": "q7", "prompt": "What is 7 + 8 * 2?", "expected": "23", "kind": "exact"}
+{"id": "q8", "prompt": "What is 0.5 + 0.25?", "expected": "0.75", "kind": "exact"}
+{"id": "q9", "prompt": "What is the capital of Kenya?", "expected": "nairobi", "kind": "contains"}
+{"id": "q10", "prompt": "What is the capital of Tanzania?", "expected": "dodoma", "kind": "contains"}
